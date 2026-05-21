@@ -144,13 +144,13 @@ SQLite database is used for storing:
 
 ### Telegram Bot
 
-![Telegram Bot](screenshots/telegram_bot.png)
+![Telegram Bot](screenshots/telegram_bot.png.png)
 
 ---
 
 ### Admin Dashboard
 
-![Dashboard](screenshots/admin_dashboard.png)
+![Dashboard](screenshots/admin_dashboard.png.png)
 
 ---
 
